@@ -1,0 +1,162 @@
+/* Start Variables */
+:root{
+  --main-color: #10cab7;
+}
+/* End Variables */
+/* Start Global Rules */
+*{
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    margin: 0;
+}
+  body{
+    font-family: 'Work Sans', sans-serif;
+  }
+
+.container{
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+/* Small */
+@media ( min-width: 768px ) {
+.container{
+  width: 750;
+}
+}
+/* Medium */
+@media ( min-width: 992px ) {
+.container{
+  width: 970px;
+}
+}
+/* Large */
+@media ( min-width: 1200 ) {
+.container{
+  width: 1170px;
+}
+} 
+.header{
+  padding: 20px;
+}
+.header .container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header .logo{
+width: 60px;
+}
+.header .links{
+  position: relative;
+}
+.header .links:hover .icon span:nth-child(2){
+  width: 100%;
+}
+.header .links .icon{
+  width: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.header .links .icon span{
+  background-color: #333;
+  margin-bottom: 5.2px;
+  height: 2.3px;
+  border-radius: 1.5px;
+}
+.header .links .icon span:first-child{
+  width: 100%;
+}
+.header .links .icon span:nth-child(2){
+  width: 60%;
+  transition: .3s;
+}
+.header .links .icon span:last-child{
+  width: 100%;
+}
+.header .links ul{
+  z-index: 1;
+ display: none;
+  list-style: none;
+  width: 200px;
+  margin: 0;
+  padding: 0;
+  background-color: #f6f6f6;
+  position: absolute;
+  right: 0;
+  top: calc(100% + 20px);
+}
+.header .links ul::before{
+  content: "";
+  border-width: 10px;
+  border-style: solid;
+  border-color: transparent transparent #f3f3f3 transparent;
+  position: absolute;
+  right: 5px; top: -20px;
+}
+.header .links:hover ul{
+display: block;
+}
+.header .links ul li a{
+  display: block;
+  padding: 15px;
+  text-decoration: none;
+  color: #222;
+  transition: .3s;
+}
+.header .links ul li a:hover{
+padding-left: 25px;
+}
+.header .links ul li:not(:last-child) a{
+border-bottom: 1px solid #eee;
+}
+  /* End Header */
+
+  /* Start Landing Section */
+.landing{
+  background-image: url(images/mountain.jfif);
+  background-size:cover;
+  height: calc( 100vh - 64px );
+  position: relative; /* توسيط العنصر بنص الاب بدونا بصير نص الشاشة */
+}
+.landing .intro-text{
+position: absolute;
+/* توسيط العنصر وسط الشاشة تماماً */
+left: 50%;
+top: 50%;
+transform: translate(-50%,-50%);
+text-align: center;
+width: 320px;
+max-width: 100%;
+}
+.landing .intro-text h1{
+margin: 0;
+color: var(--main-color);
+font-size: 45px;
+}
+.landing .intro-text p{
+font-size: 19px;
+font-weight: 500;
+line-height: 2;
+}
+  /* End Landing Section */
+
+ /* Start Features */
+.featues{
+  padding-top: 60px;
+  padding-bottom: 60px;
+  background-color: #040404;
+}
+.features .container{
+ display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px,  1fr));
+  grid-gap: 20px;
+}
+
+ /* End Features */
+
+
+ /* End Global Rules */
